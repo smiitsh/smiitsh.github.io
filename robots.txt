@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://smiitsh.github.io/smiitsh/sitemap.txt
